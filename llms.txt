@@ -1,0 +1,9 @@
+# /Abelia Beauty Salon and Institute by sadia/
+
+Canonical Origin: https://haseeb-demo.github.io/abelia-beauty-salon-and-institute-by-sadia
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/abelia-beauty-salon-and-institute-by-sadia/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/abelia-beauty-salon-and-institute-by-sadia/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/abelia-beauty-salon-and-institute-by-sadia/robots.txt): Crawler rules and permissions.
